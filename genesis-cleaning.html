@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genesis Cleaning Services — House Cleaning in the Central Valley</title>
+<meta name="description" content="Genesis Cleaning Services is a women-owned house cleaning company. Standard, deep, and move-in/move-out cleans. Call or text (209) 485-6938 for a free quote.">
+
+<!-- ============================================================
+     CLIENT-REPLACEABLE PHOTOS
+     All photography below uses Unsplash placeholders.
+     Swap each URL for the client's own photos before launch.
+     ============================================================ -->
+<script>
+const PHOTOS = {
+  hero:     "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop", // bright clean living room
+  kitchen:  "https://images.unsplash.com/photo-1556911220-bff31c812dba?q=80&w=1200&auto=format&fit=crop",   // clean kitchen
+  bathroom: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=1200&auto=format&fit=crop", // white bathroom
+  bedroom:  "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=1200&auto=format&fit=crop", // tidy bedroom
+  supplies: "https://images.unsplash.com/photo-1563453392212-326f5e854473?q=80&w=1200&auto=format&fit=crop", // cleaning supplies
+  team:     "https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1200&auto=format&fit=crop"  // cleaner at work
+};
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --linen:   #F7FAFC;   /* page background — fresh white with a cool tint */
+  --sky:     #E4F0F7;   /* tinted section background */
+  --ink:     #17313B;   /* deep petrol — text */
+  --ink-60:  #4A6470;   /* muted text */
+  --blue:    #2B7A9E;   /* primary */
+  --blue-d:  #1F5F7D;   /* primary hover */
+  --sun:     #F5C64F;   /* sunlight accent */
+  --white:   #FFFFFF;
+  --line:    #D4E2EA;
+  --radius:  18px;
+  --shadow:  0 12px 40px rgba(23,49,59,.10);
+  --wrap:    1120px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+body{
+  font-family:"Instrument Sans",system-ui,sans-serif;
+  background:var(--linen);
+  color:var(--ink);
+  line-height:1.6;
+  font-size:17px;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.08;letter-spacing:-.01em}
+h1{font-size:clamp(2.6rem,6vw,4.4rem);font-weight:800}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:700}
+h3{font-size:1.2rem;font-weight:700}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--blue);margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--sun);border-radius:2px}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,252,.86);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{
+  font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.25rem;
+  text-decoration:none;display:flex;align-items:center;gap:.55rem;
+}
+.logo .spark{color:var(--sun);font-size:1.1rem}
+.nav-links{display:flex;gap:1.8rem;list-style:none}
+.nav-links a{text-decoration:none;font-weight:500;font-size:.95rem;color:var(--ink-60);transition:color .2s}
+.nav-links a:hover{color:var(--ink)}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--blue);color:#fff;text-decoration:none;
+  font-weight:600;font-size:.95rem;
+  padding:.75rem 1.4rem;border-radius:999px;border:none;cursor:pointer;
+  transition:background .2s, transform .2s;
+}
+.btn:hover{background:var(--blue-d);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.ghost:hover{border-color:var(--blue);color:var(--blue);background:transparent}
+.btn.sun{background:var(--sun);color:var(--ink)}
+.btn.sun:hover{background:#EBB93B}
+@media(max-width:760px){.nav-links{display:none}}
+
+/* ---------- hero ---------- */
+.hero{padding:64px 0 88px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:40px}}
+.hero h1 .wipe{
+  position:relative;display:inline-block;white-space:nowrap;
+}
+.hero h1 .wipe::after{
+  content:"";position:absolute;left:-2%;right:-2%;bottom:.08em;height:.42em;
+  background:var(--sun);z-index:-1;border-radius:4px;
+  transform-origin:left center;transform:scaleX(0);
+  animation:wipe .9s cubic-bezier(.22,1,.36,1) .5s forwards;
+}
+@keyframes wipe{to{transform:scaleX(1)}}
+.hero p.lead{font-size:1.15rem;color:var(--ink-60);margin:1.4rem 0 2rem;max-width:34rem}
+.hero-ctas{display:flex;gap:.9rem;flex-wrap:wrap}
+.trust{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2.4rem}
+.trust div{display:flex;align-items:center;gap:.5rem;font-size:.9rem;font-weight:500;color:var(--ink-60)}
+.trust svg{flex-shrink:0}
+
+.hero-photo{position:relative}
+.hero-photo .frame{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  aspect-ratio:4/4.4;position:relative;
+}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-photo .frame::after{ /* squeegee-swipe sheen */
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 47%,rgba(255,255,255,.15) 53%,transparent 70%);
+  transform:translateX(-120%);
+  animation:sheen 1.4s cubic-bezier(.4,0,.2,1) .8s forwards;
+}
+@keyframes sheen{to{transform:translateX(120%)}}
+.badge-float{
+  position:absolute;left:-18px;bottom:28px;
+  background:var(--white);border-radius:14px;box-shadow:var(--shadow);
+  padding:.9rem 1.2rem;display:flex;align-items:center;gap:.8rem;
+}
+.badge-float .num{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.5rem;color:var(--blue)}
+.badge-float .lbl{font-size:.8rem;color:var(--ink-60);line-height:1.3}
+@media(max-width:900px){.badge-float{left:12px}}
+
+/* ---------- sections ---------- */
+section{padding:88px 0}
+section.tint{background:var(--sky)}
+.section-head{max-width:38rem;margin-bottom:3rem}
+.section-head p{color:var(--ink-60);margin-top:.8rem}
+
+/* services */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:2rem 1.8rem;display:flex;flex-direction:column;gap:.9rem;
+  transition:transform .25s, box-shadow .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card .icon{
+  width:46px;height:46px;border-radius:12px;background:var(--sky);
+  display:grid;place-items:center;color:var(--blue);
+}
+.card p{color:var(--ink-60);font-size:.97rem;flex:1}
+.card .from{font-weight:600;font-size:.9rem;color:var(--blue)}
+.card.featured{border:2px solid var(--sun);position:relative}
+.card.featured::before{
+  content:"Most requested";position:absolute;top:-12px;left:20px;
+  background:var(--sun);color:var(--ink);font-size:.72rem;font-weight:700;
+  letter-spacing:.06em;text-transform:uppercase;padding:.25rem .7rem;border-radius:999px;
+}
+
+/* checklist tabs */
+.rooms{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+@media(max-width:900px){.rooms{grid-template-columns:1fr}}
+.tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.tab{
+  border:1.5px solid var(--line);background:var(--white);border-radius:999px;
+  padding:.55rem 1.2rem;font-family:inherit;font-size:.92rem;font-weight:600;
+  color:var(--ink-60);cursor:pointer;transition:all .2s;
+}
+.tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.checklist{list-style:none;display:grid;gap:.7rem}
+.checklist li{
+  display:flex;gap:.7rem;align-items:flex-start;
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:.8rem 1rem;font-size:.96rem;
+}
+.checklist svg{flex-shrink:0;margin-top:3px;color:var(--blue)}
+.rooms-photo{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);position:sticky;top:96px}
+.rooms-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+
+/* how it works — a real sequence, so numbers are appropriate */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:step}
+@media(max-width:900px){.steps{grid-template-columns:1fr}}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:2rem 1.8rem;counter-increment:step;
+}
+.step::before{
+  content:counter(step);
+  font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:2rem;
+  color:var(--sun);display:block;margin-bottom:.6rem;
+}
+.step p{color:var(--ink-60);font-size:.97rem;margin-top:.4rem}
+
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:900px){.reviews{grid-template-columns:1fr}}
+.review{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.8rem;display:flex;flex-direction:column;gap:1rem;
+}
+.stars{color:var(--sun);letter-spacing:.15em;font-size:1rem}
+.review p{color:var(--ink-60);font-size:.97rem;flex:1}
+.review .who{font-weight:600;font-size:.9rem}
+
+/* area + about */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:36px}}
+.split .photo{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split .photo img{aspect-ratio:4/3.2;width:100%;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.chip{
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;font-weight:500;color:var(--ink-60);
+}
+
+/* CTA band */
+.cta-band{background:var(--ink);color:#fff;border-radius:calc(var(--radius) + 6px);
+  padding:clamp(2.5rem,6vw,4.5rem);display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;
+}
+@media(max-width:800px){.cta-band{grid-template-columns:1fr}}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.72);margin-top:.8rem;max-width:30rem}
+.cta-band .phone{
+  font-family:"Bricolage Grotesque",sans-serif;font-weight:800;
+  font-size:clamp(1.6rem,3.4vw,2.2rem);color:var(--sun);text-decoration:none;display:block;margin-top:1.2rem;
+}
+.cta-actions{display:flex;flex-direction:column;gap:.9rem}
+.cta-actions .btn{justify-content:center;padding:1rem 1.4rem;font-size:1rem}
+.cta-actions .btn.outline{background:transparent;border:1.5px solid rgba(255,255,255,.3);color:#fff}
+.cta-actions .btn.outline:hover{border-color:#fff}
+.hours{font-size:.88rem;color:rgba(255,255,255,.6);text-align:center}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:2.2rem 0;margin-top:24px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;font-size:.88rem;color:var(--ink-60)}
+.foot a{text-decoration:none}
+.foot a:hover{color:var(--blue)}
+
+/* mobile call bar */
+.callbar{display:none}
+@media(max-width:760px){
+  .callbar{
+    display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;
+    background:var(--white);border-top:1px solid var(--line);padding:.7rem 1rem;
+    gap:.7rem;box-shadow:0 -8px 30px rgba(23,49,59,.12);
+  }
+  .callbar .btn{flex:1;justify-content:center}
+  body{padding-bottom:76px}
+}
+
+/* scroll reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease, transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none}}
+
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo"><span class="spark">✦</span>Genesis Cleaning</a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#included">What's included</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn" href="tel:+12094856938">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      (209) 485-6938
+    </a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Women-owned · House cleaning</span>
+      <h1>Come home to <span class="wipe">spotless</span>.</h1>
+      <p class="lead">Genesis Cleaning Services keeps Central Valley homes fresh, healthy, and guest-ready — so your weekends belong to you again, not the mop.</p>
+      <div class="hero-ctas">
+        <a class="btn sun" href="tel:+12094856938">Get a free quote</a>
+        <a class="btn ghost" href="#services">See services</a>
+      </div>
+      <div class="trust">
+        <div>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B7A9E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          Licensed &amp; insured <!-- [CLIENT: confirm before launch] -->
+        </div>
+        <div>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B7A9E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          Supplies included
+        </div>
+        <div>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B7A9E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          Satisfaction guaranteed
+        </div>
+      </div>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="frame"><img id="ph-hero" alt="A bright, freshly cleaned living room" loading="eager"></div>
+      <div class="badge-float">
+        <span class="num">100+</span>
+        <span class="lbl">homes cleaned<br>&amp; counting <!-- [CLIENT: real number] --></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="tint">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Services</span>
+      <h2>A clean for every occasion</h2>
+      <p>Every visit follows a written checklist, and every clean is backed by our re-clean promise: if something's missed, we come back and fix it — free.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+        </div>
+        <h3>Standard clean</h3>
+        <p>The regular refresh that keeps your home consistently guest-ready: dusting, vacuuming, mopping, kitchen and bathroom surfaces. Weekly, bi-weekly, or monthly.</p>
+        <span class="from">From $— <!-- [CLIENT: pricing] --></span>
+      </div>
+      <div class="card featured reveal">
+        <div class="icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="m5 8 7-5 7 5"/><path d="M5 16l7 5 7-5"/></svg>
+        </div>
+        <h3>Deep clean</h3>
+        <p>Top-to-bottom detail work: baseboards, inside appliances, grout, ceiling fans, window sills, and the corners a standard clean doesn't reach. Ideal as a first visit or seasonal reset.</p>
+        <span class="from">From $— <!-- [CLIENT: pricing] --></span>
+      </div>
+      <div class="card reveal">
+        <div class="icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </div>
+        <h3>Move-in / move-out</h3>
+        <p>An empty-home clean built for deposits and first impressions: cabinets inside and out, appliances, closets, fixtures — ready for the walkthrough or the welcome mat.</p>
+        <span class="from">From $— <!-- [CLIENT: pricing] --></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INCLUDED -->
+<section id="included">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What's included</span>
+      <h2>Room by room, nothing skipped</h2>
+      <p>Pick a room to see exactly what a standard clean covers. No mystery, no fine print.</p>
+    </div>
+    <div class="rooms">
+      <div>
+        <div class="tabs" role="tablist" aria-label="Rooms">
+          <button class="tab" role="tab" aria-selected="true" data-room="kitchen">Kitchen</button>
+          <button class="tab" role="tab" aria-selected="false" data-room="bathroom">Bathrooms</button>
+          <button class="tab" role="tab" aria-selected="false" data-room="bedroom">Bedrooms</button>
+          <button class="tab" role="tab" aria-selected="false" data-room="living">Living areas</button>
+        </div>
+        <ul class="checklist" id="checklist"></ul>
+      </div>
+      <div class="rooms-photo reveal">
+        <img id="ph-room" alt="A sparkling clean kitchen">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="tint">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">How it works</span>
+      <h2>Three steps to a fresh start</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <h3>Call or text for a quote</h3>
+        <p>Tell us your home's size and what you need. You'll get a clear, honest price — usually within the hour.</p>
+      </div>
+      <div class="step reveal">
+        <h3>Pick a day that works</h3>
+        <p>We schedule around your life. You don't need to be home — many of our clients aren't.</p>
+      </div>
+      <div class="step reveal">
+        <h3>Walk into a spotless home</h3>
+        <p>Every visit ends with a checklist review. Not happy with something? We'll re-clean it free.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Reviews</span>
+      <h2>Neighbors who came home to spotless</h2>
+      <p><!-- [CLIENT: replace with real Google reviews — names + text] --></p>
+    </div>
+    <div class="reviews">
+      <div class="review reveal">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <p>"Placeholder review — swap this for a real Google review from the client's listing. Keep it short and specific."</p>
+        <span class="who">— Client name, City</span>
+      </div>
+      <div class="review reveal">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <p>"Placeholder review — the best reviews mention a specific detail: the oven, the baseboards, the smell of a clean house."</p>
+        <span class="who">— Client name, City</span>
+      </div>
+      <div class="review reveal">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <p>"Placeholder review — three is enough. More than that and people stop reading."</p>
+        <span class="who">— Client name, City</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT / AREA -->
+<section class="tint">
+  <div class="wrap split">
+    <div class="photo reveal"><img id="ph-team" alt="A Genesis Cleaning team member at work"></div>
+    <div class="reveal">
+      <span class="eyebrow">About us</span>
+      <h2>Women-owned, detail-obsessed</h2>
+      <p style="color:var(--ink-60);margin-top:1rem">Genesis Cleaning Services is a women-owned business built on a simple belief: a clean home changes how a whole week feels. We show up on time, clean like it's our own place, and treat your keys and your trust with the same care.</p>
+      <p style="color:var(--ink-60);margin-top:.8rem">Proudly serving the Central Valley: <!-- [CLIENT: confirm exact service area] --></p>
+      <div class="chips">
+        <span class="chip">Modesto</span>
+        <span class="chip">Stockton</span>
+        <span class="chip">Turlock</span>
+        <span class="chip">Manteca</span>
+        <span class="chip">Ceres</span>
+        <span class="chip">Riverbank</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <h2>Ready for a fresh start?</h2>
+        <p>Call or text for a free, no-pressure quote. We'll ask a few quick questions and give you an honest price.</p>
+        <a class="phone" href="tel:+12094856938">(209) 485-6938</a>
+      </div>
+      <div class="cta-actions">
+        <a class="btn sun" href="tel:+12094856938">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call now
+        </a>
+        <a class="btn outline" href="sms:+12094856938">Text us instead</a>
+        <span class="hours">Open Mon–Fri, 9 am – 5 pm <!-- [CLIENT: confirm hours] --></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year"></span> Genesis Cleaning Services · Women-owned house cleaning</span>
+    <a href="tel:+12094856938">(209) 485-6938</a>
+  </div>
+</footer>
+
+<!-- mobile sticky call bar -->
+<div class="callbar">
+  <a class="btn" href="tel:+12094856938">Call</a>
+  <a class="btn sun" href="sms:+12094856938">Text for a quote</a>
+</div>
+
+<script>
+// ---- photos ----
+document.getElementById('ph-hero').src = PHOTOS.hero;
+document.getElementById('ph-team').src = PHOTOS.team;
+
+// ---- room checklist tabs ----
+const ROOMS = {
+  kitchen: {
+    photo: PHOTOS.kitchen,
+    alt: "A sparkling clean kitchen",
+    items: [
+      "Countertops and backsplash wiped and sanitized",
+      "Sink and faucet scrubbed and polished",
+      "Stovetop and exterior of appliances cleaned",
+      "Microwave cleaned inside and out",
+      "Cabinet fronts spot-cleaned",
+      "Floors vacuumed and mopped",
+      "Trash emptied, liner replaced"
+    ]
+  },
+  bathroom: {
+    photo: PHOTOS.bathroom,
+    alt: "A bright white bathroom",
+    items: [
+      "Toilet cleaned and disinfected, inside and out",
+      "Shower, tub, and tile scrubbed",
+      "Sink, counter, and fixtures polished",
+      "Mirrors cleaned streak-free",
+      "Floors vacuumed and mopped",
+      "Trash emptied, towels straightened"
+    ]
+  },
+  bedroom: {
+    photo: PHOTOS.bedroom,
+    alt: "A tidy, freshly made bedroom",
+    items: [
+      "Beds made (linens changed on request)",
+      "Surfaces and furniture dusted",
+      "Mirrors and glass cleaned",
+      "Floors vacuumed, hard floors mopped",
+      "Light tidying and trash emptied"
+    ]
+  },
+  living: {
+    photo: PHOTOS.supplies,
+    alt: "Fresh cleaning supplies ready to go",
+    items: [
+      "All surfaces, shelves, and décor dusted",
+      "Sofa cushions straightened, under-cushion vacuum",
+      "Baseboards and window sills wiped",
+      "Floors vacuumed and mopped",
+      "General tidying so the room feels reset"
+    ]
+  }
+};
+
+const checklistEl = document.getElementById('checklist');
+const roomImg = document.getElementById('ph-room');
+const CHECK_SVG = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
+
+function renderRoom(key){
+  const room = ROOMS[key];
+  checklistEl.innerHTML = room.items.map(i => `<li>${CHECK_SVG}<span>${i}</span></li>`).join('');
+  roomImg.src = room.photo;
+  roomImg.alt = room.alt;
+}
+document.querySelectorAll('.tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-selected','false'));
+    tab.setAttribute('aria-selected','true');
+    renderRoom(tab.dataset.room);
+  });
+});
+renderRoom('kitchen');
+
+// ---- scroll reveal ----
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// ---- footer year ----
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
